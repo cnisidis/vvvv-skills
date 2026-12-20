@@ -47,6 +47,8 @@ Each skill folder (e.g. `vvvv-fundamentals/`, `vvvv-shaders/`) must be placed di
 | `vvvv-dotnet` | .NET integration — NuGet packages, .csproj config, vector type interop, async patterns |
 | `vvvv-shaders` | SDSL shaders — TextureFX, shader mixins, compute shaders, ShaderFX composition |
 | `vvvv-node-libraries` | Library project setup — AssemblyInitializer, service registration, ImportAsIs config, node factories — plus contributing PRs to existing libraries (editable packages, the .vl diff problem) |
+| `vvvv-stateful-regions` | Stateful custom regions — IRegion\<TInlay\> on its own thread, inlay hot-swap, border values across threads, app host |
+| `vvvv-node-factories` | Dynamic node factories — RegisterNodeFactory, node/pin descriptions, nodes generated from C# types, factory vs ImportAsIs |
 | `vvvv-channels` | Public channels — IChannelHub, [CanBePublished], hierarchical propagation, subscriptions, bang channels |
 | `vvvv-editor-extensions` | Editor plugins — .HDE.vl naming, Command nodes, SkiaWindow types, docking, Session API |
 | `vvvv-fileformat` | VL XML, human-preserving layout, help authoring, and a bundled persistent Python/MCP/CLI patch editor |
